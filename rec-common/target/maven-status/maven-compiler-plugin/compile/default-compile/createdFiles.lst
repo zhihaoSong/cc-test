@@ -1,0 +1,4 @@
+com/rec/common/model/RecResponse.class
+com/rec/common/model/RecRequest.class
+com/rec/common/model/UserContext.class
+com/rec/common/model/RecItem.class
