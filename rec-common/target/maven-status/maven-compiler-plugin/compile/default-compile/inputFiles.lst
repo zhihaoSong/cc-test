@@ -1,4 +1,9 @@
 /Users/zhihaosong/workspace/ai/oc-test/rec-common/src/main/java/com/rec/common/model/RecItem.java
+/Users/zhihaosong/workspace/ai/oc-test/rec-common/src/main/java/com/rec/common/service/PrerankService.java
 /Users/zhihaosong/workspace/ai/oc-test/rec-common/src/main/java/com/rec/common/model/RecRequest.java
+/Users/zhihaosong/workspace/ai/oc-test/rec-common/src/main/java/com/rec/common/service/MixService.java
 /Users/zhihaosong/workspace/ai/oc-test/rec-common/src/main/java/com/rec/common/model/UserContext.java
 /Users/zhihaosong/workspace/ai/oc-test/rec-common/src/main/java/com/rec/common/model/RecResponse.java
+/Users/zhihaosong/workspace/ai/oc-test/rec-common/src/main/java/com/rec/common/service/RerankService.java
+/Users/zhihaosong/workspace/ai/oc-test/rec-common/src/main/java/com/rec/common/service/RankService.java
+/Users/zhihaosong/workspace/ai/oc-test/rec-common/src/main/java/com/rec/common/service/RecallService.java

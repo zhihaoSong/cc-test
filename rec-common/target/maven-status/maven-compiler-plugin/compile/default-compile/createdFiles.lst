@@ -1,4 +1,9 @@
+com/rec/common/service/MixService.class
+com/rec/common/service/RecallService.class
+com/rec/common/service/PrerankService.class
 com/rec/common/model/RecResponse.class
+com/rec/common/service/RankService.class
+com/rec/common/service/RerankService.class
 com/rec/common/model/RecRequest.class
 com/rec/common/model/UserContext.class
 com/rec/common/model/RecItem.class
