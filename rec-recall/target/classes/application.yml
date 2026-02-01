@@ -1,0 +1,13 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: rec-recall
+
+recall:
+  strategies:
+    - hot
+    - vector
+    - i2i
+  default-limit: 5000
