@@ -1,0 +1,11 @@
+server:
+  port: 8085
+
+spring:
+  application:
+    name: rec-mix
+
+mix:
+  default-limit: 20
+  video-ratio: 0.5
+  ad-slots: [4, 9, 14]

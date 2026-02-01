@@ -1,0 +1,6 @@
+com/rec/gateway/client/ServiceClient$1.class
+com/rec/gateway/service/RecommendService.class
+com/rec/gateway/GatewayApplication.class
+com/rec/gateway/client/ServiceClient.class
+com/rec/gateway/controller/RecommendController.class
+com/rec/gateway/client/ServiceClient$2.class

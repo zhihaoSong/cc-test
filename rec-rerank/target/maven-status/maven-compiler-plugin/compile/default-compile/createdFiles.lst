@@ -1,0 +1,4 @@
+com/rec/rerank/RerankApplication.class
+com/rec/rerank/diversity/DiversityScatter.class
+com/rec/rerank/controller/RerankController.class
+com/rec/rerank/service/RerankServiceImpl.class

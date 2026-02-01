@@ -1,0 +1,25 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: rec-gateway
+
+services:
+  recall:
+    url: http://localhost:8081
+  prerank:
+    url: http://localhost:8082
+  rank:
+    url: http://localhost:8083
+  rerank:
+    url: http://localhost:8084
+  mix:
+    url: http://localhost:8085
+
+pipeline:
+  recall-limit: 5000
+  prerank-limit: 500
+  rank-limit: 100
+  rerank-limit: 50
+  mix-limit: 20

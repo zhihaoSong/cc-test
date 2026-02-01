@@ -1,0 +1,12 @@
+server:
+  port: 8084
+
+spring:
+  application:
+    name: rec-rerank
+
+rerank:
+  default-limit: 50
+  diversity:
+    type-interval: 3
+    author-interval: 5
